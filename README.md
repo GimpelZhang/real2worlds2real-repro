@@ -1,0 +1,25 @@
+# Real2Worlds2Real Reproduction (RSI-S2-R1)
+
+Reproduction of arXiv:2611.31098 (A1-三 open-source capabilities + A3 three reimplemented modules), excluding real-robot deployment.
+Paper: Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation.
+
+- Campaign plan/ledger: `~/文档/RSI_S2R1_Plan_detailed.md`, `~/文档/RSI_S2R1_Plan_Complete.md`
+- Preregistered LOCK: `/mnt/artifacts/simpraxis/rsi_s2r1/prereg/S2R1-PREREG-LOCK.json`
+- Deviation registry: `docs/deviations.md`
+- Upstream repository (reference): github.com/real2worlds2real/real2worlds2real (MIT)
+
+## Contents
+
+| Directory | Module |
+|---|---|
+| `train_act/` | A3-1 point-cloud ACT trainer/policy reimplementation (`train_act` backend contract) |
+| `dp_dp3/` | A3-2 Diffusion Policy / DP3 + DAgger reimplementation (pending) |
+| `bodex_curobo/` | A3-3 BODex + cuRobo / ENPIRE integration (pending) |
+| `repro/` | reproducible experiment drivers writing evidence under `/mnt/artifacts/simpraxis/rsi_s2r1/runs/` |
+| `tests/` | contract/self-checks |
+
+## Reproduction
+
+This repository is developed under `/mnt/assets/simpraxis/rsi_s2r1/real2worlds2real-repro`.
+Host Python 3.12 venv: `/mnt/venvs/rsi_s2r1_host/bin/python` (PyTorch CPU).
+See `REPORT.md` for measured results and boundaries.
