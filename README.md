@@ -13,7 +13,7 @@ Paper: Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot 
 | Directory | Module |
 |---|---|
 | `train_act/` | A3-1 point-cloud ACT trainer/policy reimplementation (`train_act` backend contract) |
-| `dp_dp3/` | A3-2 Diffusion Policy / DP3 + DAgger reimplementation (pending) |
+| `dp_dp3/` | A3-2 Diffusion Policy / DP3 + DAgger reimplementation (task/diffusion/dagger; driver `repro/dp_experiment.py`) |
 | `bodex_curobo/` | A3-3 BODex + cuRobo / ENPIRE integration (pending) |
 | `repro/` | reproducible experiment drivers writing evidence under `/mnt/artifacts/simpraxis/rsi_s2r1/runs/` |
 | `tests/` | contract/self-checks |
