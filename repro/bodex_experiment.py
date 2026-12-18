@@ -4,7 +4,7 @@
 Run with /mnt/venvs/isaac-arena/bin/python (py3.12, torch CUDA, cuRobo v2,
 matplotlib) or any environment with torch+numpy+scipy+yaml; cuRobo planning
 requires the cuRobo v2 install and a CUDA GPU (A800 available here).
-Writes result.json with schema spmipraxis.s2r1.a33_result.v1 and visuals
+Writes result.json with schema simpraxis.s2r1.a33_result.v1 and visuals
 A3-3_bodex_grasp.png / A3-3_curobo_trajectory.png.
 """
 from __future__ import annotations

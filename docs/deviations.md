@@ -6,7 +6,6 @@
 - D-04: paper Table 2/3/S1 evaluation slices, baselines, and task code are not released; kept as external anchors only.
 - D-05: /mnt cleanup performed in three batches (archives docs/verdicts extracted before deleting data tarballs); weight copies deleted with per-file sha256 provenance.
 - D-06: lightweight world-building route (Agent-Blender + mesh) chosen; SAM3D/SAM3/DA3/3DGRUT heavy stack not provisioned.
-- D-06: A1-1 lightweight route (Agent-Blender + mesh); SAM3D/SAM3/DA3/VGGT/3DGRUT heavy stack not provisioned, Table 2 external anchor not scored.
 - D-07: A1-2 native synthetic sliding trial replaces paper Table 3 seven-task video calibration (EV-RealPhys/IRIS/GAUGE slices & baselines not released).
 - D-08: A3-2 self-built lightweight 2D/3D manipulation task replaces paper Stack Cups/Fold Cloth task definitions/data; N9 scores mechanism direction with conservative thresholds.
 - D-09: A3-1 uses self-built synthetic cloud_q29 demonstrations (40 train / 10 held-out fixed seeds) instead of paper's 60 real-robot demos; N8 scores contract and learnability, not paper real-robot ACT accuracy.
