@@ -1,6 +1,8 @@
-# Real2Worlds2Real Reproduction (RSI-S2-R1)
+# Real2Worlds2Real Reproduction (RSI-S2-R1 + RSI-S2-R2)
 
-Reproduction of arXiv:2611.31098 (A1-三 open-source capabilities + A3 three reimplemented modules), excluding real-robot deployment.
+Reproduction of arXiv:2611.31098, excluding real-robot deployment.
+- **RSI-S2-R1 (Q33)**: A1-三 open-source capabilities + A3 three reimplemented modules (see below, `REPORT.md`, `docs/deviations.md`).
+- **RSI-S2-R2 (Q34)**: real-capture physical twins + render compare–correct loop + digital cousins + Appendix D world-fidelity metrics (`s2r2/`, `s2r2/README.md`, `s2r2/REPORT.md`, `s2r2/deviations.md`; verdicts `POINT1_NOT_ESTABLISHED` / `POINT8_PARTIAL`).
 Paper: Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation.
 
 - Campaign plan/ledger: `~/文档/RSI_S2R1_Plan_detailed.md`, `~/文档/RSI_S2R1_Plan_Complete.md`
@@ -17,6 +19,7 @@ Paper: Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot 
 | `bodex_curobo/` | A3-3 BODex + cuRobo / ENPIRE integration (`bodex_bilevel.py`, `curobo_plan.py`, `enpire_contract.py`; driver `repro/bodex_experiment.py`) |
 | `repro/` | reproducible experiment drivers writing evidence under `/mnt/artifacts/simpraxis/rsi_s2r1/runs/` |
 | `tests/` | contract/self-checks |
+| `s2r2/` | RSI-S2-R2 (Q34): physical twin USDZ builder, clean Isaac/Newton replay, auto compare-correct loop, cousins validation, Appendix D metrics & twin measurement, closeout judge (see `s2r2/README.md`) |
 
 ## Reproduction
 
