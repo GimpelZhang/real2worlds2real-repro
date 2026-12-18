@@ -26,3 +26,5 @@ Paper: Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot 
 This repository is developed under `/mnt/assets/simpraxis/rsi_s2r1/real2worlds2real-repro`.
 Host Python 3.12 venv: `/mnt/venvs/rsi_s2r1_host/bin/python` (PyTorch CPU).
 See `REPORT.md` for measured results and boundaries. License: MIT (see `LICENSE`); third-party attribution: `THIRD_PARTY_NOTICES.md`.
+
+- `s2r2b/` — RSI-S2-R2b（Q34b 改进战役）：失败驱动的复现改进迭代（见 s2r2b/REPORT.md）。
