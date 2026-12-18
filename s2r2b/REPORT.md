@@ -36,8 +36,8 @@
 - recon_coverage 5/5 场景建成孪生（`runs/stage1/recon_coverage.json`）；inherited_from_q34.json v2 记录继承/修改。
 
 ### 阶段 2（终测/盲评/封板）
-- 终测 25 checks：E1 all_pass / E2 all_pass / E3 failed（E3.upstream_cousins_mechanism_executed） / E4 all_pass / E5 all_pass → point1 NOT_ESTABLISHED、point8 PARTIAL、q34b Q34B_PLATEAU。
-- 新盲评包 `review/blind_packet/`（中性路径，35 证据/代码件 + 42 日志 sha）；两通道独立盲评 12 项 → `review/blind_review_{A,B}.json` + `blind_review_merged.json`。
+- 终测 25 checks（`closeout/closure_check.json` problems=[]）：24/25 通过；唯一失败 E3.upstream_cousins_mechanism_executed；E1 all_pass / E2 all_pass / E3 failed / E4 all_pass / E5 all_pass → point1 NOT_ESTABLISHED、point8 PARTIAL、q34b Q34B_PLATEAU（blind_review_pass=true）。
+- 新盲评包 `review/blind_packet/`（中性路径，35 证据/代码件 + 42 日志 sha）；两通道独立盲评 12 项 → `review/blind_review_{A,B}.json` + `blind_review_merged.json`；原始 A 11/12、B 10/12；PS-3 分歧经 design 裁决判 0（齿轮无啮合/耦合约束，仅反向 drive 目标）→ 合并 A 10/12、B 10/12（均 0.833≥0.8，无未决 HIGH，e_pass=true；两项 0=PS-3 与 CO-1）。
 - `closeout/stop_record.json`（plateau round4，绑定 improvement_curve sha）；`closeout/cost_report.json`、`recursive_axis.json`、`deviation_registry.json`（Q34B-D-01..10）、`scope_lines.json`（SL-01 逐字沿用 Q34 签收，inherited_from_sha256 a7acd5eb…）、`table2_deviations.json`（继承）。
 - 三签 `closeout/signs.json` 绑终树 + closure sha；冷跑 `cold_run_current.log` 对基线 `cold_run_baseline.log`（Q34 6 既有红）→ `cold_run_compare.json zero_new_red`；环境 `env_check.json`（容器 0 / 显存≤200MiB / 账 2928 0 行 / 零推送）。
 - 复现代码入 `real2worlds2real-repro` 仓 `s2r2b/`（与 Q34 `s2r2` 同仓；本地 commit，push 人工 STOP 门）。
