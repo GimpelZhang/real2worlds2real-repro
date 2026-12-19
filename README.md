@@ -28,3 +28,4 @@ Host Python 3.12 venv: `/mnt/venvs/rsi_s2r1_host/bin/python` (PyTorch CPU).
 See `REPORT.md` for measured results and boundaries. License: MIT (see `LICENSE`); third-party attribution: `THIRD_PARTY_NOTICES.md`.
 
 - `s2r2b/` — RSI-S2-R2b（Q34b 改进战役）：失败驱动的复现改进迭代（见 s2r2b/REPORT.md）。
+- `s2r2c/` — RSI-S2-R2c（Q34c 平台期诊断+改进战役）：诊断 repairable→上游资产/glue/cousins 机制修复（见 s2r2c/REPORT.md）。
